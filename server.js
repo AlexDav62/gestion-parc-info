@@ -13,7 +13,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 const pool = mysql.createPool({
   host: 'localhost',
   user: 'root',       // ← ton user MySQL
-  password: '',       // ← ton mot de passe MySQL (vide si aucun)
+  password: 'root',       // ← ton mot de passe MySQL (vide si aucun)
   database: 'bts_parc_info'
 });
 
@@ -28,7 +28,7 @@ app.get('/api/equipements', (req, res) => {
       res.json(results);
     });
   } catch (err) {
-    res.status(500).json({ erreur: 'Erreur serveur' });
+    res.status(500).json({ erreur: 'Erreur grggrg' });
   }
 });
 
